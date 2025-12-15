@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ESP/ESP.vcxproj" Id="6507fc25-64b5-494e-9497-de45ff368f6c" />
+</Solution>
